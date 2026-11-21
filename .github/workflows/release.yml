@@ -33,10 +33,10 @@ jobs:
       - run: npm pack
       - name: Create the draft release
         run: |
-          gh release create "$GITHUB_REF_NAME" auto-context-*.tgz --draft --verify-tag \
+          gh release create "$GITHUB_REF_NAME" *.tgz --draft --verify-tag \
             --title "auto-context $GITHUB_REF_NAME" --generate-notes \
-            --notes "See [CHANGELOG.md](https://github.com/${{ github.repository }}/blob/main/CHANGELOG.md) for what changed. Install with \`npx auto-context\`." \
-            || gh release upload "$GITHUB_REF_NAME" auto-context-*.tgz --clobber
+            --notes "See [CHANGELOG.md](https://github.com/${{ github.repository }}/blob/main/CHANGELOG.md) for what changed. Install with \`npx @crystalflux/auto-context\`." \
+            || gh release upload "$GITHUB_REF_NAME" *.tgz --clobber
 
   publish:
     needs: draft

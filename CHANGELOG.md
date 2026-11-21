@@ -19,7 +19,7 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   type. It is refreshed at each session start once it exists.
 - `/handoff` writes the goal, decisions, files and next steps to
   `auto-context/`. `/handoff resume` reads them back in a fresh session.
-- `npx auto-context` installs the plugin.
+- `npx @crystalflux/auto-context` installs the plugin.
 
 [Unreleased]: https://github.com/joezhuo2/auto-context/compare/v0.1.0...HEAD
 [0.1.0]: https://github.com/joezhuo2/auto-context/releases/tag/v0.1.0

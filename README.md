@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/joezhuo2/auto-context/releases/latest"><img src="https://img.shields.io/github/v/release/joezhuo2/auto-context?logo=github&color=orange" alt="release"></a>
-  <a href="https://www.npmjs.com/package/auto-context"><img src="https://img.shields.io/npm/v/auto-context?logo=npm&color=blue" alt="npm"></a>
+  <a href="https://www.npmjs.com/package/@crystalflux/auto-context"><img src="https://img.shields.io/npm/v/%40crystalflux%2Fauto-context?logo=npm&color=blue" alt="npm"></a>
   <a href="https://github.com/joezhuo2/auto-context/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/joezhuo2/auto-context/ci.yml?branch=main&label=CI&logo=githubactions&logoColor=white" alt="CI"></a>
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey" alt="platform: Windows | macOS | Linux">
   <img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757" alt="Claude Code plugin">
@@ -30,7 +30,7 @@
 ## Install
 
 ```bash
-npx auto-context
+npx @crystalflux/auto-context
 ```
 
 This runs the two Claude Code commands below for you. You can also run them
@@ -139,8 +139,8 @@ history of the session it came from. A handoff starts with four short files.
 | `/repo-map` | Builds or refreshes `auto-context/map.md` |
 | `/handoff` | Writes the four handoff files |
 | `/handoff resume` | Reads the handoff files and continues the work |
-| `npx auto-context` | Installs the plugin |
-| `npx auto-context map [dir]` | Builds the map from a terminal |
+| `npx @crystalflux/auto-context` | Installs the plugin |
+| `npx @crystalflux/auto-context map [dir]` | Builds the map from a terminal |
 
 ## Settings
 
