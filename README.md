@@ -1,5 +1,8 @@
 <h1 align="center">auto-context</h1>
 
+> [!IMPORTANT]
+> Moved to [joezhuo2/skills](https://github.com/joezhuo2/skills/tree/main/auto-context). This repo is archived and gets no updates.
+
 <p align="center">
   <a href="https://github.com/joezhuo2/auto-context/releases/latest"><img src="https://img.shields.io/github/v/release/joezhuo2/auto-context?logo=github&color=orange" alt="release"></a>
   <a href="https://www.npmjs.com/package/@crystalflux/auto-context"><img src="https://img.shields.io/npm/v/%40crystalflux%2Fauto-context?logo=npm&color=blue" alt="npm"></a>
